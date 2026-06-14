@@ -6,15 +6,15 @@ import sys
 NUM_ROWS = 50
 
 
-COLUMNS = ["COLUMN_1", "COLUMN_2", "COLUMN_3", "COLUMN_4"]
-
+COLUMNS = ["TITLE", "AUTHOR", "PRICE", "YEAR"]
 def generate_row():
-
+    titles = ["War and Peace", "1984"]
+    authors = ["Leo Tolstoy", "George Orwell"]
     return {
-        "COLUMN_1": random.randint(0, 100),
-        "COLUMN_2": round(random.uniform(1.5, 9.9), 2),
-        "COLUMN_3": random.randint(0, 100),
-        "COLUMN_4": random.choice(["A", "B", "C"]),
+        "TITILE": random.choice(title),
+        "AUTHOR": random.choice(authors)
+        "PRICE": round(random.uniform(5.99, 29.99), 2),
+        "YEAR": random.randint(1868, 1949),
     }
 
 OUTPUT_DIR = sys.argv[1] if len(sys.argv) > 1 else "/data"
